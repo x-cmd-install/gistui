@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 3458884,
       "digest": "sha256:aeb9ded06f4c2d72c3be63add1ec9acee576f017fd728b24310efc12f743aeb9",
-      "download_count": 13,
+      "download_count": 14,
       "created_at": "2026-11-29T02:14:51Z",
       "updated_at": "2026-11-29T02:14:51Z",
       "browser_download_url": "https://github.com/akunzai/gistui/releases/download/v0.25.1/gistui-v0.25.1-aarch64-apple-darwin.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 109,
       "digest": "sha256:9d6ab8c49d43b08849daf6c623794674db1e9b803b73908d0b9209bf85314eca",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-11-29T02:14:51Z",
       "updated_at": "2026-11-29T02:14:51Z",
       "browser_download_url": "https://github.com/akunzai/gistui/releases/download/v0.25.1/gistui-v0.25.1-aarch64-apple-darwin.tar.gz.sha256"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 3838201,
       "digest": "sha256:5f69ab668d50168320447091c94af183834cea5c71bef1a2c5b060abf402e066",
-      "download_count": 4,
+      "download_count": 6,
       "created_at": "2026-11-29T02:14:51Z",
       "updated_at": "2026-11-29T02:14:51Z",
       "browser_download_url": "https://github.com/akunzai/gistui/releases/download/v0.25.1/gistui-v0.25.1-aarch64-unknown-linux-gnu.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 114,
       "digest": "sha256:f894cff7c7e7f67343e2a0287ab9f4cdc7516081905a9be62664c250271ef199",
-      "download_count": 1,
+      "download_count": 3,
       "created_at": "2026-11-29T02:14:51Z",
       "updated_at": "2026-11-29T02:14:51Z",
       "browser_download_url": "https://github.com/akunzai/gistui/releases/download/v0.25.1/gistui-v0.25.1-aarch64-unknown-linux-gnu.tar.gz.sha256"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 108,
       "digest": "sha256:632654d89163cf5fa92d3c74c009e91b77de6cc12d14e8222ec844d7af688857",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-11-29T02:14:51Z",
       "updated_at": "2026-11-29T02:14:51Z",
       "browser_download_url": "https://github.com/akunzai/gistui/releases/download/v0.25.1/gistui-v0.25.1-x86_64-apple-darwin.tar.gz.sha256"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 3425464,
       "digest": "sha256:7b508e36e872b625fea269f49d1846be54538205cea968483d4a4f2c9376c8ee",
-      "download_count": 6,
+      "download_count": 8,
       "created_at": "2026-11-29T02:14:51Z",
       "updated_at": "2026-11-29T02:14:51Z",
       "browser_download_url": "https://github.com/akunzai/gistui/releases/download/v0.25.1/gistui-v0.25.1-x86_64-pc-windows-msvc.zip"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 108,
       "digest": "sha256:a634409ccf49c68831396ee023f4daf90825f49b1af19fe57a519e5e90bff506",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-11-29T02:14:51Z",
       "updated_at": "2026-11-29T02:14:51Z",
       "browser_download_url": "https://github.com/akunzai/gistui/releases/download/v0.25.1/gistui-v0.25.1-x86_64-pc-windows-msvc.zip.sha256"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 3899881,
       "digest": "sha256:9f5a8e97b03c16567810eb1c1f43c89dfbfa18b34de5e4293f3cb45f7fa97e81",
-      "download_count": 14,
+      "download_count": 17,
       "created_at": "2026-11-29T02:14:51Z",
       "updated_at": "2026-11-29T02:14:51Z",
       "browser_download_url": "https://github.com/akunzai/gistui/releases/download/v0.25.1/gistui-v0.25.1-x86_64-unknown-linux-gnu.tar.gz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 113,
       "digest": "sha256:a412422747e753ede3164a47b3a0b7f5aab36901e54a901291cb560b47bb9b5b",
-      "download_count": 3,
+      "download_count": 5,
       "created_at": "2026-11-29T02:14:51Z",
       "updated_at": "2026-11-29T02:14:51Z",
       "browser_download_url": "https://github.com/akunzai/gistui/releases/download/v0.25.1/gistui-v0.25.1-x86_64-unknown-linux-gnu.tar.gz.sha256"
