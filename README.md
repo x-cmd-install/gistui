@@ -33,7 +33,7 @@ Total: **36,669** lines of code across **86** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.25.1` (2026-11-29)
-- **Last commit**: 2026-12-04
+- **Last commit**: 2026-12-07
 - **Assets in release**: 10
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **36,669** lines of code across **86** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 33 · **Merged PRs**: 389 · **Open PRs**: 0 · **Closed issues**: 196 · **Open issues**: 0 · **Commits**: 993
+- **Releases**: 33 · **Merged PRs**: 393 · **Open PRs**: 0 · **Closed issues**: 196 · **Open issues**: 0 · **Commits**: 1001
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 1 | 17 | 0 | 1 | 0 | 0 |
-| last60d | 2026-10-07 | 1 | 33 | 0 | 1 | 0 | 0 |
-| 90d | 2026-09-07 | 8 | 118 | 0 | 32 | 0 | 0 |
-| last180d | 2026-06-09 | 33 | 369 | 0 | 174 | 0 | 0 |
-| 360d | 2025-12-11 | 33 | 389 | 0 | 196 | 0 | 0 |
-| last720d | 2024-12-16 | 33 | 389 | 0 | 196 | 0 | 993 |
+| 30d | 2026-11-08 | 1 | 21 | 0 | 1 | 0 | 17 |
+| last60d | 2026-10-09 | 1 | 35 | 0 | 1 | 0 | 35 |
+| 90d | 2026-09-09 | 8 | 118 | 0 | 32 | 0 | 124 |
+| last180d | 2026-06-11 | 30 | 358 | 0 | 172 | 0 | 449 |
+| 360d | 2025-12-13 | 33 | 393 | 0 | 196 | 0 | 618 |
+| last720d | 2024-12-18 | 33 | 393 | 0 | 196 | 0 | 1001 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for gistui lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T08:37:38Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T13:28:04Z._
