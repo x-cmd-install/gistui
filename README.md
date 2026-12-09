@@ -48,12 +48,12 @@ Total: **36,669** lines of code across **86** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 1 | 21 | 0 | 1 | 0 | 17 |
-| last60d | 2026-10-09 | 1 | 35 | 0 | 1 | 0 | 35 |
-| 90d | 2026-09-09 | 8 | 118 | 0 | 32 | 0 | 124 |
-| last180d | 2026-06-11 | 30 | 358 | 0 | 172 | 0 | 449 |
-| 360d | 2025-12-13 | 33 | 393 | 0 | 196 | 0 | 618 |
-| last720d | 2024-12-18 | 33 | 393 | 0 | 196 | 0 | 1001 |
+| 30d | 2026-11-09 | 1 | 17 | 0 | 1 | 0 | 17 |
+| last60d | 2026-10-10 | 1 | 35 | 0 | 1 | 0 | 35 |
+| 90d | 2026-09-10 | 8 | 118 | 0 | 32 | 0 | 124 |
+| last180d | 2026-06-12 | 28 | 345 | 0 | 163 | 0 | 449 |
+| 360d | 2025-12-14 | 33 | 393 | 0 | 196 | 0 | 618 |
+| last720d | 2024-12-19 | 33 | 393 | 0 | 196 | 0 | 1001 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for gistui lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T13:28:04Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T13:15:09Z._
