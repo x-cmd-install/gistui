@@ -2,8 +2,8 @@
   srcname: gistui
   binname: gistui
   visiblename: gistui
-  version: 0.25.0
-  origversion: 0.25.0-1
+  version: 0.25.1
+  origversion: 0.25.1-1
   status: unique
   summary: A terminal UI for managing GitHub Gists
   maintainers:
@@ -14,8 +14,8 @@
   srcname: gistui-bin
   binname: gistui-bin
   visiblename: gistui-bin
-  version: 0.25.0
-  origversion: 0.25.0-1
+  version: 0.25.1
+  origversion: 0.25.1-1
   status: unique
   summary: A terminal UI for managing GitHub Gists
   maintainers:
