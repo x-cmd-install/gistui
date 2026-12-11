@@ -14,11 +14,11 @@ x install gistui
 
 ## Code insight
 
-Total: **36,669** lines of code across **86** files in the top 5 languages.
+Total: **36,732** lines of code across **86** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 35,186 | 777 | 3,230 | 75 |
+| Rust | 35,249 | 777 | 3,234 | 75 |
 | Python | 530 | 22 | 54 | 3 |
 | TypeScript | 226 | 44 | 28 | 4 |
 | Html | 221 | 1 | 6 | 1 |
@@ -32,8 +32,8 @@ Total: **36,669** lines of code across **86** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.25.1` (2026-11-29)
-- **Last commit**: 2026-12-07
+- **Latest**: `v0.25.2` (2026-12-11)
+- **Last commit**: 2026-12-11
 - **Assets in release**: 10
 
 ## Popularity
@@ -42,33 +42,33 @@ Total: **36,669** lines of code across **86** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 33 · **Merged PRs**: 393 · **Open PRs**: 0 · **Closed issues**: 196 · **Open issues**: 0 · **Commits**: 1001
+- **Releases**: 34 · **Merged PRs**: 395 · **Open PRs**: 0 · **Closed issues**: 196 · **Open issues**: 0 · **Commits**: 1005
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 1 | 17 | 0 | 1 | 0 | 17 |
-| last60d | 2026-10-11 | 1 | 35 | 0 | 1 | 0 | 35 |
-| 90d | 2026-09-11 | 8 | 118 | 0 | 32 | 0 | 124 |
-| last180d | 2026-06-13 | 26 | 344 | 0 | 163 | 0 | 449 |
-| 360d | 2025-12-15 | 33 | 393 | 0 | 196 | 0 | 618 |
-| last720d | 2024-12-20 | 33 | 393 | 0 | 196 | 0 | 1001 |
+| 30d | 2026-11-11 | 2 | 19 | 0 | 1 | 0 | 19 |
+| last60d | 2026-10-12 | 2 | 37 | 0 | 1 | 0 | 37 |
+| 90d | 2026-09-12 | 9 | 118 | 0 | 32 | 0 | 126 |
+| last180d | 2026-06-14 | 27 | 330 | 0 | 151 | 0 | 451 |
+| 360d | 2025-12-16 | 34 | 395 | 0 | 196 | 0 | 620 |
+| last720d | 2024-12-21 | 34 | 395 | 0 | 196 | 0 | 1005 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [gistui-v0.25.1-aarch64-apple-darwin.tar.gz](https://github.com/akunzai/gistui/releases/download/v0.25.1/gistui-v0.25.1-aarch64-apple-darwin.tar.gz) | 3.3 MiB | `native/darwin/arm64` |
-| [gistui-v0.25.1-aarch64-apple-darwin.tar.gz.sha256](https://github.com/akunzai/gistui/releases/download/v0.25.1/gistui-v0.25.1-aarch64-apple-darwin.tar.gz.sha256) | 109 B | `native/darwin/arm64` |
-| [gistui-v0.25.1-aarch64-unknown-linux-gnu.tar.gz](https://github.com/akunzai/gistui/releases/download/v0.25.1/gistui-v0.25.1-aarch64-unknown-linux-gnu.tar.gz) | 3.7 MiB | `native/linux/arm64/glibc` |
-| [gistui-v0.25.1-aarch64-unknown-linux-gnu.tar.gz.sha256](https://github.com/akunzai/gistui/releases/download/v0.25.1/gistui-v0.25.1-aarch64-unknown-linux-gnu.tar.gz.sha256) | 114 B | `native/linux/arm64/glibc` |
-| [gistui-v0.25.1-x86_64-apple-darwin.tar.gz](https://github.com/akunzai/gistui/releases/download/v0.25.1/gistui-v0.25.1-x86_64-apple-darwin.tar.gz) | 3.5 MiB | `native/darwin/x64` |
-| [gistui-v0.25.1-x86_64-apple-darwin.tar.gz.sha256](https://github.com/akunzai/gistui/releases/download/v0.25.1/gistui-v0.25.1-x86_64-apple-darwin.tar.gz.sha256) | 108 B | `native/darwin/x64` |
-| [gistui-v0.25.1-x86_64-pc-windows-msvc.zip](https://github.com/akunzai/gistui/releases/download/v0.25.1/gistui-v0.25.1-x86_64-pc-windows-msvc.zip) | 3.3 MiB | `native/win/x64` |
-| [gistui-v0.25.1-x86_64-pc-windows-msvc.zip.sha256](https://github.com/akunzai/gistui/releases/download/v0.25.1/gistui-v0.25.1-x86_64-pc-windows-msvc.zip.sha256) | 108 B | `native/win/x64` |
-| [gistui-v0.25.1-x86_64-unknown-linux-gnu.tar.gz](https://github.com/akunzai/gistui/releases/download/v0.25.1/gistui-v0.25.1-x86_64-unknown-linux-gnu.tar.gz) | 3.7 MiB | `native/linux/x64/glibc` |
-| [gistui-v0.25.1-x86_64-unknown-linux-gnu.tar.gz.sha256](https://github.com/akunzai/gistui/releases/download/v0.25.1/gistui-v0.25.1-x86_64-unknown-linux-gnu.tar.gz.sha256) | 113 B | `native/linux/x64/glibc` |
+| [gistui-v0.25.2-aarch64-apple-darwin.tar.gz](https://github.com/akunzai/gistui/releases/download/v0.25.2/gistui-v0.25.2-aarch64-apple-darwin.tar.gz) | 3.3 MiB | `native/darwin/arm64` |
+| [gistui-v0.25.2-aarch64-apple-darwin.tar.gz.sha256](https://github.com/akunzai/gistui/releases/download/v0.25.2/gistui-v0.25.2-aarch64-apple-darwin.tar.gz.sha256) | 109 B | `native/darwin/arm64` |
+| [gistui-v0.25.2-aarch64-unknown-linux-gnu.tar.gz](https://github.com/akunzai/gistui/releases/download/v0.25.2/gistui-v0.25.2-aarch64-unknown-linux-gnu.tar.gz) | 3.7 MiB | `native/linux/arm64/glibc` |
+| [gistui-v0.25.2-aarch64-unknown-linux-gnu.tar.gz.sha256](https://github.com/akunzai/gistui/releases/download/v0.25.2/gistui-v0.25.2-aarch64-unknown-linux-gnu.tar.gz.sha256) | 114 B | `native/linux/arm64/glibc` |
+| [gistui-v0.25.2-x86_64-apple-darwin.tar.gz](https://github.com/akunzai/gistui/releases/download/v0.25.2/gistui-v0.25.2-x86_64-apple-darwin.tar.gz) | 3.5 MiB | `native/darwin/x64` |
+| [gistui-v0.25.2-x86_64-apple-darwin.tar.gz.sha256](https://github.com/akunzai/gistui/releases/download/v0.25.2/gistui-v0.25.2-x86_64-apple-darwin.tar.gz.sha256) | 108 B | `native/darwin/x64` |
+| [gistui-v0.25.2-x86_64-pc-windows-msvc.zip](https://github.com/akunzai/gistui/releases/download/v0.25.2/gistui-v0.25.2-x86_64-pc-windows-msvc.zip) | 3.3 MiB | `native/win/x64` |
+| [gistui-v0.25.2-x86_64-pc-windows-msvc.zip.sha256](https://github.com/akunzai/gistui/releases/download/v0.25.2/gistui-v0.25.2-x86_64-pc-windows-msvc.zip.sha256) | 108 B | `native/win/x64` |
+| [gistui-v0.25.2-x86_64-unknown-linux-gnu.tar.gz](https://github.com/akunzai/gistui/releases/download/v0.25.2/gistui-v0.25.2-x86_64-unknown-linux-gnu.tar.gz) | 3.7 MiB | `native/linux/x64/glibc` |
+| [gistui-v0.25.2-x86_64-unknown-linux-gnu.tar.gz.sha256](https://github.com/akunzai/gistui/releases/download/v0.25.2/gistui-v0.25.2-x86_64-unknown-linux-gnu.tar.gz.sha256) | 113 B | `native/linux/x64/glibc` |
 
 ## Improve this data
 
@@ -79,4 +79,4 @@ Install metadata for gistui lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T15:02:37Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T17:06:07Z._
