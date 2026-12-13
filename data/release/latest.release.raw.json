@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 3835847,
       "digest": "sha256:ba2d921d490d8d2cc0f2d1495ec5d968562afd8dee690e25b9fbbb8bfb1bc33f",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-11T15:32:53Z",
       "updated_at": "2026-12-11T15:32:54Z",
       "browser_download_url": "https://github.com/akunzai/gistui/releases/download/v0.25.2/gistui-v0.25.2-aarch64-unknown-linux-gnu.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 3429177,
       "digest": "sha256:54da03550f36117f65f9b6fbaab490b86a6691cc93bf27c7581d3fe8a990424c",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-12-11T15:32:53Z",
       "updated_at": "2026-12-11T15:32:53Z",
       "browser_download_url": "https://github.com/akunzai/gistui/releases/download/v0.25.2/gistui-v0.25.2-x86_64-pc-windows-msvc.zip"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 108,
       "digest": "sha256:8f671eae66993da03cd87b0e1f5bdca73abbc4331efc48a650043f0798465cdb",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-11T15:32:53Z",
       "updated_at": "2026-12-11T15:32:53Z",
       "browser_download_url": "https://github.com/akunzai/gistui/releases/download/v0.25.2/gistui-v0.25.2-x86_64-pc-windows-msvc.zip.sha256"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 3892188,
       "digest": "sha256:7fc54ecdaeaf0cb442219dc56080ad2e0a4af2e59ba80f7dd5a2d89cdbf1a833",
-      "download_count": 5,
+      "download_count": 8,
       "created_at": "2026-12-11T15:32:53Z",
       "updated_at": "2026-12-11T15:32:53Z",
       "browser_download_url": "https://github.com/akunzai/gistui/releases/download/v0.25.2/gistui-v0.25.2-x86_64-unknown-linux-gnu.tar.gz"
