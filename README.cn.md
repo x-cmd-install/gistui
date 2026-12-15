@@ -14,11 +14,11 @@ x install gistui
 
 ## 代码洞察
 
-合计: **36,732** 行代码（覆盖前 5 种语言、共 **86** 个文件）。
+合计: **36,783** 行代码（覆盖前 5 种语言、共 **86** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 35,249 | 777 | 3,234 | 75 |
+| Rust | 35,300 | 777 | 3,244 | 75 |
 | Python | 530 | 22 | 54 | 3 |
 | TypeScript | 226 | 44 | 28 | 4 |
 | Html | 221 | 1 | 6 | 1 |
@@ -32,43 +32,43 @@ x install gistui
 
 ## 发布
 
-- **最新版本**: `v0.25.2` (2026-12-11)
-- **最近提交**: 2026-12-12
+- **最新版本**: `v0.25.3` (2026-12-14)
+- **最近提交**: 2026-12-14
 - **Release 含资产**: 10 个
 
 ## 流行度
 
-- **Star**: 15 · **Fork**: 0 · **开放 issue**: 196 · **贡献者**: 2
+- **Star**: 15 · **Fork**: 0 · **开放 issue**: 197 · **贡献者**: 2
 
 ## 累计统计
 
-- **发布数**: 34 · **已合并 PR**: 398 · **开放 PR**: 0 · **已关闭 issue**: 196 · **开放 issue**: 0 · **提交数**: 1011
+- **发布数**: 35 · **已合并 PR**: 405 · **开放 PR**: 0 · **已关闭 issue**: 197 · **开放 issue**: 0 · **提交数**: 1025
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 2 | 22 | 0 | 1 | 0 | 19 |
-| last60d | 2026-10-15 | 2 | 36 | 0 | 1 | 0 | 32 |
-| 90d | 2026-09-15 | 9 | 116 | 0 | 32 | 0 | 123 |
-| last180d | 2026-06-17 | 24 | 319 | 0 | 147 | 0 | 375 |
-| 360d | 2025-12-19 | 34 | 398 | 0 | 196 | 0 | 623 |
-| last720d | 2024-12-24 | 34 | 398 | 0 | 196 | 0 | 1011 |
+| 30d | 2026-11-15 | 3 | 29 | 0 | 2 | 0 | 26 |
+| last60d | 2026-10-16 | 3 | 43 | 0 | 2 | 0 | 39 |
+| 90d | 2026-09-16 | 10 | 122 | 0 | 33 | 0 | 130 |
+| last180d | 2026-06-18 | 24 | 326 | 0 | 148 | 0 | 382 |
+| 360d | 2025-12-20 | 35 | 405 | 0 | 197 | 0 | 630 |
+| last720d | 2024-12-25 | 35 | 405 | 0 | 197 | 0 | 1025 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [gistui-v0.25.2-aarch64-apple-darwin.tar.gz](https://github.com/akunzai/gistui/releases/download/v0.25.2/gistui-v0.25.2-aarch64-apple-darwin.tar.gz) | 3.3 MiB | `native/darwin/arm64` |
-| [gistui-v0.25.2-aarch64-apple-darwin.tar.gz.sha256](https://github.com/akunzai/gistui/releases/download/v0.25.2/gistui-v0.25.2-aarch64-apple-darwin.tar.gz.sha256) | 109 B | `native/darwin/arm64` |
-| [gistui-v0.25.2-aarch64-unknown-linux-gnu.tar.gz](https://github.com/akunzai/gistui/releases/download/v0.25.2/gistui-v0.25.2-aarch64-unknown-linux-gnu.tar.gz) | 3.7 MiB | `native/linux/arm64/glibc` |
-| [gistui-v0.25.2-aarch64-unknown-linux-gnu.tar.gz.sha256](https://github.com/akunzai/gistui/releases/download/v0.25.2/gistui-v0.25.2-aarch64-unknown-linux-gnu.tar.gz.sha256) | 114 B | `native/linux/arm64/glibc` |
-| [gistui-v0.25.2-x86_64-apple-darwin.tar.gz](https://github.com/akunzai/gistui/releases/download/v0.25.2/gistui-v0.25.2-x86_64-apple-darwin.tar.gz) | 3.5 MiB | `native/darwin/x64` |
-| [gistui-v0.25.2-x86_64-apple-darwin.tar.gz.sha256](https://github.com/akunzai/gistui/releases/download/v0.25.2/gistui-v0.25.2-x86_64-apple-darwin.tar.gz.sha256) | 108 B | `native/darwin/x64` |
-| [gistui-v0.25.2-x86_64-pc-windows-msvc.zip](https://github.com/akunzai/gistui/releases/download/v0.25.2/gistui-v0.25.2-x86_64-pc-windows-msvc.zip) | 3.3 MiB | `native/win/x64` |
-| [gistui-v0.25.2-x86_64-pc-windows-msvc.zip.sha256](https://github.com/akunzai/gistui/releases/download/v0.25.2/gistui-v0.25.2-x86_64-pc-windows-msvc.zip.sha256) | 108 B | `native/win/x64` |
-| [gistui-v0.25.2-x86_64-unknown-linux-gnu.tar.gz](https://github.com/akunzai/gistui/releases/download/v0.25.2/gistui-v0.25.2-x86_64-unknown-linux-gnu.tar.gz) | 3.7 MiB | `native/linux/x64/glibc` |
-| [gistui-v0.25.2-x86_64-unknown-linux-gnu.tar.gz.sha256](https://github.com/akunzai/gistui/releases/download/v0.25.2/gistui-v0.25.2-x86_64-unknown-linux-gnu.tar.gz.sha256) | 113 B | `native/linux/x64/glibc` |
+| [gistui-v0.25.3-aarch64-apple-darwin.tar.gz](https://github.com/akunzai/gistui/releases/download/v0.25.3/gistui-v0.25.3-aarch64-apple-darwin.tar.gz) | 4.0 MiB | `native/darwin/arm64` |
+| [gistui-v0.25.3-aarch64-apple-darwin.tar.gz.sha256](https://github.com/akunzai/gistui/releases/download/v0.25.3/gistui-v0.25.3-aarch64-apple-darwin.tar.gz.sha256) | 109 B | `native/darwin/arm64` |
+| [gistui-v0.25.3-aarch64-unknown-linux-gnu.tar.gz](https://github.com/akunzai/gistui/releases/download/v0.25.3/gistui-v0.25.3-aarch64-unknown-linux-gnu.tar.gz) | 4.3 MiB | `native/linux/arm64/glibc` |
+| [gistui-v0.25.3-aarch64-unknown-linux-gnu.tar.gz.sha256](https://github.com/akunzai/gistui/releases/download/v0.25.3/gistui-v0.25.3-aarch64-unknown-linux-gnu.tar.gz.sha256) | 114 B | `native/linux/arm64/glibc` |
+| [gistui-v0.25.3-x86_64-apple-darwin.tar.gz](https://github.com/akunzai/gistui/releases/download/v0.25.3/gistui-v0.25.3-x86_64-apple-darwin.tar.gz) | 4.3 MiB | `native/darwin/x64` |
+| [gistui-v0.25.3-x86_64-apple-darwin.tar.gz.sha256](https://github.com/akunzai/gistui/releases/download/v0.25.3/gistui-v0.25.3-x86_64-apple-darwin.tar.gz.sha256) | 108 B | `native/darwin/x64` |
+| [gistui-v0.25.3-x86_64-pc-windows-msvc.zip](https://github.com/akunzai/gistui/releases/download/v0.25.3/gistui-v0.25.3-x86_64-pc-windows-msvc.zip) | 3.7 MiB | `native/win/x64` |
+| [gistui-v0.25.3-x86_64-pc-windows-msvc.zip.sha256](https://github.com/akunzai/gistui/releases/download/v0.25.3/gistui-v0.25.3-x86_64-pc-windows-msvc.zip.sha256) | 108 B | `native/win/x64` |
+| [gistui-v0.25.3-x86_64-unknown-linux-gnu.tar.gz](https://github.com/akunzai/gistui/releases/download/v0.25.3/gistui-v0.25.3-x86_64-unknown-linux-gnu.tar.gz) | 4.5 MiB | `native/linux/x64/glibc` |
+| [gistui-v0.25.3-x86_64-unknown-linux-gnu.tar.gz.sha256](https://github.com/akunzai/gistui/releases/download/v0.25.3/gistui-v0.25.3-x86_64-unknown-linux-gnu.tar.gz.sha256) | 113 B | `native/linux/x64/glibc` |
 
 ## 改进这些数据
 
@@ -79,4 +79,4 @@ gistui 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261214.yml` · 2026-12-14T15:43:41Z._
+_数据快照: `data/card/261215.yml` · 2026-12-15T21:08:53Z._
