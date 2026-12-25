@@ -14,13 +14,13 @@ x install gistui
 
 ## 代码洞察
 
-合计: **37,346** 行代码（覆盖前 5 种语言、共 **87** 个文件）。
+合计: **38,154** 行代码（覆盖前 5 种语言、共 **90** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 35,754 | 778 | 3,282 | 75 |
+| Rust | 36,560 | 802 | 3,348 | 78 |
 | Python | 623 | 25 | 72 | 4 |
-| TypeScript | 242 | 51 | 29 | 4 |
+| TypeScript | 244 | 53 | 29 | 4 |
 | Html | 221 | 1 | 6 | 1 |
 | Sh | 206 | 23 | 33 | 3 |
 
@@ -32,43 +32,43 @@ x install gistui
 
 ## 发布
 
-- **最新版本**: `v0.26.0` (2026-12-20)
-- **最近提交**: 2026-12-21
+- **最新版本**: `v0.27.0` (2026-12-25)
+- **最近提交**: 2026-12-25
 - **Release 含资产**: 10 个
 
 ## 流行度
 
-- **Star**: 15 · **Fork**: 0 · **开放 issue**: 201 · **贡献者**: 2
+- **Star**: 15 · **Fork**: 0 · **开放 issue**: 209 · **贡献者**: 2
 
 ## 累计统计
 
-- **发布数**: 36 · **已合并 PR**: 415 · **开放 PR**: 0 · **已关闭 issue**: 201 · **开放 issue**: 0 · **提交数**: 1048
+- **发布数**: 37 · **已合并 PR**: 427 · **开放 PR**: 0 · **已关闭 issue**: 209 · **开放 issue**: 0 · **提交数**: 1072
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 4 | 33 | 0 | 6 | 0 | 33 |
-| last60d | 2026-10-25 | 4 | 49 | 0 | 6 | 0 | 46 |
-| 90d | 2026-09-25 | 10 | 108 | 0 | 25 | 0 | 83 |
-| last180d | 2026-06-27 | 20 | 297 | 0 | 130 | 0 | 386 |
-| 360d | 2025-12-29 | 36 | 415 | 0 | 201 | 0 | 640 |
-| last720d | 2025-01-03 | 36 | 415 | 0 | 201 | 0 | 1048 |
+| 30d | 2026-11-25 | 5 | 45 | 0 | 14 | 0 | 45 |
+| last60d | 2026-10-26 | 5 | 58 | 0 | 14 | 0 | 58 |
+| 90d | 2026-09-26 | 10 | 99 | 0 | 20 | 0 | 95 |
+| last180d | 2026-06-28 | 21 | 309 | 0 | 138 | 0 | 398 |
+| 360d | 2025-12-30 | 37 | 427 | 0 | 209 | 0 | 652 |
+| last720d | 2025-01-04 | 37 | 427 | 0 | 209 | 0 | 1072 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [gistui-v0.26.0-aarch64-apple-darwin.tar.gz](https://github.com/akunzai/gistui/releases/download/v0.26.0/gistui-v0.26.0-aarch64-apple-darwin.tar.gz) | 4.0 MiB | `native/darwin/arm64` |
-| [gistui-v0.26.0-aarch64-apple-darwin.tar.gz.sha256](https://github.com/akunzai/gistui/releases/download/v0.26.0/gistui-v0.26.0-aarch64-apple-darwin.tar.gz.sha256) | 109 B | `native/darwin/arm64` |
-| [gistui-v0.26.0-aarch64-unknown-linux-gnu.tar.gz](https://github.com/akunzai/gistui/releases/download/v0.26.0/gistui-v0.26.0-aarch64-unknown-linux-gnu.tar.gz) | 4.3 MiB | `native/linux/arm64/glibc` |
-| [gistui-v0.26.0-aarch64-unknown-linux-gnu.tar.gz.sha256](https://github.com/akunzai/gistui/releases/download/v0.26.0/gistui-v0.26.0-aarch64-unknown-linux-gnu.tar.gz.sha256) | 114 B | `native/linux/arm64/glibc` |
-| [gistui-v0.26.0-x86_64-apple-darwin.tar.gz](https://github.com/akunzai/gistui/releases/download/v0.26.0/gistui-v0.26.0-x86_64-apple-darwin.tar.gz) | 4.3 MiB | `native/darwin/x64` |
-| [gistui-v0.26.0-x86_64-apple-darwin.tar.gz.sha256](https://github.com/akunzai/gistui/releases/download/v0.26.0/gistui-v0.26.0-x86_64-apple-darwin.tar.gz.sha256) | 108 B | `native/darwin/x64` |
-| [gistui-v0.26.0-x86_64-pc-windows-msvc.zip](https://github.com/akunzai/gistui/releases/download/v0.26.0/gistui-v0.26.0-x86_64-pc-windows-msvc.zip) | 3.7 MiB | `native/win/x64` |
-| [gistui-v0.26.0-x86_64-pc-windows-msvc.zip.sha256](https://github.com/akunzai/gistui/releases/download/v0.26.0/gistui-v0.26.0-x86_64-pc-windows-msvc.zip.sha256) | 108 B | `native/win/x64` |
-| [gistui-v0.26.0-x86_64-unknown-linux-gnu.tar.gz](https://github.com/akunzai/gistui/releases/download/v0.26.0/gistui-v0.26.0-x86_64-unknown-linux-gnu.tar.gz) | 4.5 MiB | `native/linux/x64/glibc` |
-| [gistui-v0.26.0-x86_64-unknown-linux-gnu.tar.gz.sha256](https://github.com/akunzai/gistui/releases/download/v0.26.0/gistui-v0.26.0-x86_64-unknown-linux-gnu.tar.gz.sha256) | 113 B | `native/linux/x64/glibc` |
+| [gistui-v0.27.0-aarch64-apple-darwin.tar.gz](https://github.com/akunzai/gistui/releases/download/v0.27.0/gistui-v0.27.0-aarch64-apple-darwin.tar.gz) | 4.1 MiB | `native/darwin/arm64` |
+| [gistui-v0.27.0-aarch64-apple-darwin.tar.gz.sha256](https://github.com/akunzai/gistui/releases/download/v0.27.0/gistui-v0.27.0-aarch64-apple-darwin.tar.gz.sha256) | 109 B | `native/darwin/arm64` |
+| [gistui-v0.27.0-aarch64-unknown-linux-gnu.tar.gz](https://github.com/akunzai/gistui/releases/download/v0.27.0/gistui-v0.27.0-aarch64-unknown-linux-gnu.tar.gz) | 4.4 MiB | `native/linux/arm64/glibc` |
+| [gistui-v0.27.0-aarch64-unknown-linux-gnu.tar.gz.sha256](https://github.com/akunzai/gistui/releases/download/v0.27.0/gistui-v0.27.0-aarch64-unknown-linux-gnu.tar.gz.sha256) | 114 B | `native/linux/arm64/glibc` |
+| [gistui-v0.27.0-x86_64-apple-darwin.tar.gz](https://github.com/akunzai/gistui/releases/download/v0.27.0/gistui-v0.27.0-x86_64-apple-darwin.tar.gz) | 4.3 MiB | `native/darwin/x64` |
+| [gistui-v0.27.0-x86_64-apple-darwin.tar.gz.sha256](https://github.com/akunzai/gistui/releases/download/v0.27.0/gistui-v0.27.0-x86_64-apple-darwin.tar.gz.sha256) | 108 B | `native/darwin/x64` |
+| [gistui-v0.27.0-x86_64-pc-windows-msvc.zip](https://github.com/akunzai/gistui/releases/download/v0.27.0/gistui-v0.27.0-x86_64-pc-windows-msvc.zip) | 3.8 MiB | `native/win/x64` |
+| [gistui-v0.27.0-x86_64-pc-windows-msvc.zip.sha256](https://github.com/akunzai/gistui/releases/download/v0.27.0/gistui-v0.27.0-x86_64-pc-windows-msvc.zip.sha256) | 108 B | `native/win/x64` |
+| [gistui-v0.27.0-x86_64-unknown-linux-gnu.tar.gz](https://github.com/akunzai/gistui/releases/download/v0.27.0/gistui-v0.27.0-x86_64-unknown-linux-gnu.tar.gz) | 4.5 MiB | `native/linux/x64/glibc` |
+| [gistui-v0.27.0-x86_64-unknown-linux-gnu.tar.gz.sha256](https://github.com/akunzai/gistui/releases/download/v0.27.0/gistui-v0.27.0-x86_64-unknown-linux-gnu.tar.gz.sha256) | 113 B | `native/linux/x64/glibc` |
 
 ## 改进这些数据
 
@@ -79,4 +79,4 @@ gistui 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261224.yml` · 2026-12-24T06:47:18Z._
+_数据快照: `data/card/261225.yml` · 2026-12-25T07:01:45Z._
