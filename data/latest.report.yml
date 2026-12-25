@@ -2,107 +2,107 @@ about:
   description: "A terminal UI for managing Gists"
   license: MIT
   homepage: https://akunzai.github.io/gistui/
-  head: 9c73eb6
+  head: 9c6342e
   archived: false
-  latestVersion: "v0.26.0"
-  latestRelease: "v0.26.0"
+  latestVersion: "v0.27.0"
+  latestRelease: "v0.27.0"
   latestPrerelease: ""
-  collectedAt: 2026-12-24T06:46:53Z
+  collectedAt: 2026-12-25T07:01:20Z
 timeline:
   created: 2026-06-08
-  lastCommit: 2026-12-21
-  lastVersion: 2026-12-20
-  lastRelease: 2026-12-20
+  lastCommit: 2026-12-25
+  lastVersion: 2026-12-25
+  lastRelease: 2026-12-25
   lastPrerelease: 
 popularity:
   star: 15
   watcher: 1
   fork: 0
-  release: 36
+  release: 37
   contributor: 2
-  pullRequest: 420
-  issue: 201
+  pullRequest: 432
+  issue: 209
 language:
-  Rust: 1561511
+  Rust: 1591550
   Python: 23764
   HTML: 19258
   TypeScript: 11936
   Shell: 8809
   PowerShell: 7626
-totalBytes: 1632904
+totalBytes: 1662943
 recent:
   last30d:
-    since: 2026-11-24
-    release: 4
-    mergedPR: 33
+    since: 2026-11-25
+    release: 5
+    mergedPR: 45
     openPR: 0
-    closedIssue: 6
+    closedIssue: 14
     openIssue: 0
-    commit: 33
+    commit: 45
   last60d:
-    since: 2026-10-25
-    release: 4
-    mergedPR: 49
+    since: 2026-10-26
+    release: 5
+    mergedPR: 58
     openPR: 0
-    closedIssue: 6
+    closedIssue: 14
     openIssue: 0
-    commit: 46
+    commit: 58
   last90d:
-    since: 2026-09-25
+    since: 2026-09-26
     release: 10
-    mergedPR: 108
+    mergedPR: 99
     openPR: 0
-    closedIssue: 25
+    closedIssue: 20
     openIssue: 0
-    commit: 83
+    commit: 95
   last180d:
-    since: 2026-06-27
-    release: 20
-    mergedPR: 297
+    since: 2026-06-28
+    release: 21
+    mergedPR: 309
     openPR: 0
-    closedIssue: 130
+    closedIssue: 138
     openIssue: 0
-    commit: 386
+    commit: 398
   last360d:
-    since: 2025-12-29
-    release: 36
-    mergedPR: 415
+    since: 2025-12-30
+    release: 37
+    mergedPR: 427
     openPR: 0
-    closedIssue: 201
+    closedIssue: 209
     openIssue: 0
-    commit: 640
+    commit: 652
   last720d:
-    since: 2025-01-03
-    release: 36
-    mergedPR: 415
+    since: 2025-01-04
+    release: 37
+    mergedPR: 427
     openPR: 0
-    closedIssue: 201
+    closedIssue: 209
     openIssue: 0
-    commit: 1048
+    commit: 1072
 total:
-  release: 36
-  mergedPR: 415
+  release: 37
+  mergedPR: 427
   openPR: 0
-  closedIssue: 201
+  closedIssue: 209
   openIssue: 0
-  commit: 1048
+  commit: 1072
 ---
 path: /home/runner/.x-repo/github.com/akunzai/gistui
-collectedAt: 2026-12-24T06:46:56Z
+collectedAt: 2026-12-25T07:01:22Z
 loc:
   Rust:
-    code: 35754
-    comments: 778
-    blanks: 3282
-    files: 75
+    code: 36560
+    comments: 802
+    blanks: 3348
+    files: 78
   Python:
     code: 623
     comments: 25
     blanks: 72
     files: 4
   TypeScript:
-    code: 242
-    comments: 51
+    code: 244
+    comments: 53
     blanks: 29
     files: 4
   Html:
@@ -132,15 +132,15 @@ loc:
     files: 4
   Markdown:
     code: 0
-    comments: 1207
-    blanks: 373
+    comments: 1242
+    blanks: 376
     files: 19
 total:
-  code: 37581
-  comments: 4839
-  blanks: 3948
-  files: 114
+  code: 38389
+  comments: 4963
+  blanks: 4019
+  files: 117
 ---
 
 ---
-{"id":489714466,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOS0j9Zs4dMHMi","tag_name":"v0.26.0","target_commitish":"main","name":"v0.26.0","draft":false,"immutable":true,"prerelease":false,"created_at":"2026-12-20T04:39:33Z","updated_at":"2026-12-20T04:47:27Z","published_at":"2026-12-20T04:47:27Z","assets":[{"id":909080059,"node_id":"RA_kwDOS0j9Zs42L3X7","name":"gistui-v0.26.0-aarch64-apple-darwin.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":4203650,"digest":"sha256:25eae0ad4a7ebf6ca06cf04e9f7d5a1f958452ec98a1431c1ab13d04ed450a8f","download_count":11,"created_at":"2026-12-20T04:47:26Z","updated_at":"2026-12-20T04:47:27Z"},{"id":909080052,"node_id":"RA_kwDOS0j9Zs42L3X0","name":"gistui-v0.26.0-aarch64-apple-darwin.tar.gz.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":109,"digest":"sha256:37fd043853951a1303e4dccc97ab07a251fe4190b61e3133503da3053524f819","download_count":3,"created_at":"2026-12-20T04:47:26Z","updated_at":"2026-12-20T04:47:26Z"},{"id":909080054,"node_id":"RA_kwDOS0j9Zs42L3X2","name":"gistui-v0.26.0-aarch64-unknown-linux-gnu.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":4547627,"digest":"sha256:e914d62991a3e193f8ac0fb9c06df16c27755ec588bda9c194796fa152dc150a","download_count":5,"created_at":"2026-12-20T04:47:26Z","updated_at":"2026-12-20T04:47:27Z"},{"id":909080057,"node_id":"RA_kwDOS0j9Zs42L3X5","name":"gistui-v0.26.0-aarch64-unknown-linux-gnu.tar.gz.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":114,"digest":"sha256:01b88dd1114fe21bbd92a33470236680302fb04542f63cfa50c20976837c02cb","download_count":2,"created_at":"2026-12-20T04:47:26Z","updated_at":"2026-12-20T04:47:26Z"},{"id":909080053,"node_id":"RA_kwDOS0j9Zs42L3X1","name":"gistui-v0.26.0-x86_64-apple-darwin.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":4471141,"digest":"sha256:2bbe4595c441e1ffcbc968e03d14c239da738e40cc18a313da1af309f5b6abf5","download_count":2,"created_at":"2026-12-20T04:47:26Z","updated_at":"2026-12-20T04:47:27Z"},{"id":909080055,"node_id":"RA_kwDOS0j9Zs42L3X3","name":"gistui-v0.26.0-x86_64-apple-darwin.tar.gz.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":108,"digest":"sha256:1e17b9d0a030af70643457ddc31613cfa59e51479502ba62114143edfd81a937","download_count":2,"created_at":"2026-12-20T04:47:26Z","updated_at":"2026-12-20T04:47:26Z"},{"id":909080058,"node_id":"RA_kwDOS0j9Zs42L3X6","name":"gistui-v0.26.0-x86_64-pc-windows-msvc.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":3920528,"digest":"sha256:32d420312e8cc1b30ba0760ae21492aa8009f6e1c7776bc1e5f66727695f765b","download_count":5,"created_at":"2026-12-20T04:47:26Z","updated_at":"2026-12-20T04:47:26Z"},{"id":909080050,"node_id":"RA_kwDOS0j9Zs42L3Xy","name":"gistui-v0.26.0-x86_64-pc-windows-msvc.zip.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":108,"digest":"sha256:09a3f430f7286bac273d5ab93ef15bd5acdc4b9d4821cb58ac39b2421cddd4f1","download_count":5,"created_at":"2026-12-20T04:47:26Z","updated_at":"2026-12-20T04:47:26Z"},{"id":909080056,"node_id":"RA_kwDOS0j9Zs42L3X4","name":"gistui-v0.26.0-x86_64-unknown-linux-gnu.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":4717870,"digest":"sha256:e080dfaea601c9ff4a3aa1801e7e213a41dd01d1f9e6917caaba33d4a1297eee","download_count":13,"created_at":"2026-12-20T04:47:26Z","updated_at":"2026-12-20T04:47:26Z"},{"id":909080049,"node_id":"RA_kwDOS0j9Zs42L3Xx","name":"gistui-v0.26.0-x86_64-unknown-linux-gnu.tar.gz.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":113,"digest":"sha256:af40631614fd34d8fc5680670a4c47c16195cf6a262d68e08b59dee0851acd5d","download_count":3,"created_at":"2026-12-20T04:47:26Z","updated_at":"2026-12-20T04:47:26Z"}],"body":"<!-- Release notes generated using configuration in .github/release.yml at v0.26.0 -->\n\n## What's Changed\n### 🚀 Features\n* Reload a sync Diff to pick up outside changes by @akunzai in https://github.com/akunzai/gistui/pull/612\n* Make a secret gist public, and refresh the gist list on demand by @akunzai in https://github.com/akunzai/gistui/pull/616\n### 🐛 Bug Fixes\n* Report when the browser cannot open by @akunzai in https://github.com/akunzai/gistui/pull/617\n\n\n**Full Changelog**: https://github.com/akunzai/gistui/compare/v0.25.3...v0.26.0","mentions_count":1}
+{"id":497039538,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOS0j9Zs4doDiy","tag_name":"v0.27.0","target_commitish":"main","name":"v0.27.0","draft":false,"immutable":true,"prerelease":false,"created_at":"2026-12-25T06:52:21Z","updated_at":"2026-12-25T07:00:27Z","published_at":"2026-12-25T07:00:27Z","assets":[{"id":939107211,"node_id":"RA_kwDOS0j9Zs43-aOL","name":"gistui-v0.27.0-aarch64-apple-darwin.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":4249703,"digest":"sha256:d14f7a03dc5ed9af200549cf47a4fb62eb6dc7f83d422e2dd5cec9966dc3f02b","download_count":0,"created_at":"2026-12-25T07:00:17Z","updated_at":"2026-12-25T07:00:18Z"},{"id":939107208,"node_id":"RA_kwDOS0j9Zs43-aOI","name":"gistui-v0.27.0-aarch64-apple-darwin.tar.gz.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":109,"digest":"sha256:f31941af50050548691181e47af3b706eacb755ac00c6f3c71426125cf8327c9","download_count":0,"created_at":"2026-12-25T07:00:17Z","updated_at":"2026-12-25T07:00:18Z"},{"id":939107213,"node_id":"RA_kwDOS0j9Zs43-aON","name":"gistui-v0.27.0-aarch64-unknown-linux-gnu.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":4592646,"digest":"sha256:bb957f0b3395e7f2889511eafc0f5c4b674c87eaa4423f1c499ecf2c0f379b15","download_count":0,"created_at":"2026-12-25T07:00:17Z","updated_at":"2026-12-25T07:00:24Z"},{"id":939107205,"node_id":"RA_kwDOS0j9Zs43-aOF","name":"gistui-v0.27.0-aarch64-unknown-linux-gnu.tar.gz.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":114,"digest":"sha256:c3e9353621e779aa05d1d5b4c52a72c6358e3667c7df6a9ee3235dc0688556c1","download_count":0,"created_at":"2026-12-25T07:00:17Z","updated_at":"2026-12-25T07:00:18Z"},{"id":939107212,"node_id":"RA_kwDOS0j9Zs43-aOM","name":"gistui-v0.27.0-x86_64-apple-darwin.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":4508435,"digest":"sha256:e20a74386081ee556957f1df0995eceb4d0b26741634739fd23d273341302c29","download_count":0,"created_at":"2026-12-25T07:00:17Z","updated_at":"2026-12-25T07:00:23Z"},{"id":939107207,"node_id":"RA_kwDOS0j9Zs43-aOH","name":"gistui-v0.27.0-x86_64-apple-darwin.tar.gz.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":108,"digest":"sha256:cec81345dec09be7f3b7fb89cc31317b36a65e71f81c39be9fee7267ecb84c8c","download_count":0,"created_at":"2026-12-25T07:00:17Z","updated_at":"2026-12-25T07:00:18Z"},{"id":939107210,"node_id":"RA_kwDOS0j9Zs43-aOK","name":"gistui-v0.27.0-x86_64-pc-windows-msvc.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":3965701,"digest":"sha256:a48cc4d01261a22bf188d482e26b29297f0005e730ca24c8fc5dfc75953ccb34","download_count":0,"created_at":"2026-12-25T07:00:17Z","updated_at":"2026-12-25T07:00:18Z"},{"id":939107206,"node_id":"RA_kwDOS0j9Zs43-aOG","name":"gistui-v0.27.0-x86_64-pc-windows-msvc.zip.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":108,"digest":"sha256:195132aa6bd8a4cbe90a8dab7e7160e22deea33d722d5a4cbfb81a0ce2ef28b1","download_count":0,"created_at":"2026-12-25T07:00:17Z","updated_at":"2026-12-25T07:00:18Z"},{"id":939107215,"node_id":"RA_kwDOS0j9Zs43-aOP","name":"gistui-v0.27.0-x86_64-unknown-linux-gnu.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":4761213,"digest":"sha256:2a33b8a8c418649f8f9d8b2535bfb483743e8c4267cadeba62416c8edc7d6c54","download_count":0,"created_at":"2026-12-25T07:00:18Z","updated_at":"2026-12-25T07:00:26Z"},{"id":939107209,"node_id":"RA_kwDOS0j9Zs43-aOJ","name":"gistui-v0.27.0-x86_64-unknown-linux-gnu.tar.gz.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":113,"digest":"sha256:0419a91a157a497cb00e57218c5cd29c609482af63ab59678f75cbe841472a89","download_count":0,"created_at":"2026-12-25T07:00:17Z","updated_at":"2026-12-25T07:00:18Z"}],"body":"<!-- Release notes generated using configuration in .github/release.yml at v0.27.0 -->\n\n## What's Changed\n### 🚀 Features\n* Make key hints clickable with the mouse by @akunzai in https://github.com/akunzai/gistui/pull/624\n* Dim footer hints whose key does nothing by @akunzai in https://github.com/akunzai/gistui/pull/635\n### 🐛 Bug Fixes\n* Stop List keys acting on a previously viewed gist by @akunzai in https://github.com/akunzai/gistui/pull/629\n* Show whole status messages on Diff and Settings by @akunzai in https://github.com/akunzai/gistui/pull/630\n* Keep the menu from crashing on a narrow terminal by @akunzai in https://github.com/akunzai/gistui/pull/632\n* Scroll the command palette to its selection by @akunzai in https://github.com/akunzai/gistui/pull/634\n* Report failed comment loads and let them be retried by @akunzai in https://github.com/akunzai/gistui/pull/636\n* Open the right Help topic from every screen by @akunzai in https://github.com/akunzai/gistui/pull/637\n* Say why a hunk past the size limit is not staged by @akunzai in https://github.com/akunzai/gistui/pull/639\n* Keep download and upload in the diff footer at 100 columns by @akunzai in https://github.com/akunzai/gistui/pull/641\n### ⬆️ Dependencies\n* ci: bump the github-actions group with 4 updates by @dependabot[bot] in https://github.com/akunzai/gistui/pull/622\n* chore: bump zip from 9.9.0 to 9.10.0 by @dependabot[bot] in https://github.com/akunzai/gistui/pull/618\n* chore: bump tar from 0.4.46 to 0.4.47 by @dependabot[bot] in https://github.com/akunzai/gistui/pull/620\n* chore: bump synoptic from 3.0.1 to 3.0.2 by @dependabot[bot] in https://github.com/akunzai/gistui/pull/621\n* chore: bump similar from 3.2.1 to 3.3.0 by @dependabot[bot] in https://github.com/akunzai/gistui/pull/619\n\n\n**Full Changelog**: https://github.com/akunzai/gistui/compare/v0.26.0...v0.27.0","mentions_count":2}
